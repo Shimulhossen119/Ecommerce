@@ -1,0 +1,760 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  resize: none;
+}
+:root {
+  --color-primary: #fff;
+  --color-secondary: #2fce98;
+  --color-tertiary: #777;
+  --color-bg: #eee;
+  --color-bg1: #334678;
+  --color-text: #111;
+  --shadow: 0 25px 29px rgba(63, 78, 100, 0.15);
+  --transition: all 0.3s ease;
+  --width-lg: 80%;
+  --width-sm: 95%;
+}
+
+html,
+body {
+  font-family: "Pacifico", cursive;
+  font-family: "Poppins", sans-serif;
+  background: var(--color-primary);
+  color: var(--color-text);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+/* Webkit scrollbar (vendor-prefixed selectors need 2 dashes) */
+::-webkit-scrollbar {
+  height: 0.5rem;
+  width: 0.5rem;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 4px;
+}
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+a {
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+p,
+span {
+  font-size: 0.9rem;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2rem;
+}
+h1 {
+  font-size: 2.8rem;
+}
+h2 {
+  font-size: 2rem;
+}
+h3 {
+  font-size: 1.6rem;
+}
+h4 {
+  font-size: 1.3rem;
+}
+.container {
+  margin: 0 auto;
+  width: var(--width-lg);
+  padding: 0 1rem; /* small horizontal padding for narrow viewports */
+  max-width: 1400px;
+}
+select {
+  padding: 0;
+}
+.btn {
+  display: inline-block;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  padding: 1rem 1rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  transition: var(--transition);
+}
+.btn:hover {
+  letter-spacing: 0.1rem;
+}
+.title {
+  text-align: center;
+  align-items: center;
+}
+.title h2 {
+  margin-bottom: 4rem;
+  margin-top: 4rem;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+.title h2::before {
+  content: "";
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  background: var(--color-secondary);
+  height: 0.2rem;
+  width: 5rem;
+}
+
+/* =====================================
+              NAVBAR
+======================================= */
+
+.top-nav {
+  background: var(--color-bg);
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container .info {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  padding-right: 1rem;
+}
+
+.tn-btns {
+  display: flex;
+  gap: 2rem;
+}
+.tn-btns a,
+.tn-btns > div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: var(--color-text);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.tn-btns a:hover {
+  color: var(--color-secondary);
+}
+.tn-btns i {
+  font-size: 1rem;
+}
+.tn-btns #currency-select {
+  background: var(--color-bg);
+  border: 0.05rem solid var(--color-text);
+}
+.botten-nav {
+  padding: 0.5rem 0;
+}
+.logo {
+  font-family: "pacifico", cursive;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding-right: 1.5rem;
+}
+.log div:last-child {
+  font-size: 0.6rem;
+  letter-spacing: 1rem;
+  color: var(--color-secondary);
+}
+.bn-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navlist {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+.navlist li a {
+  text-transform: capitalize;
+  font-weight: 400;
+}
+
+.navlist li a:hover {
+  color: var(--color-secondary);
+}
+
+.bn-container .icon {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.bn-container .icon i {
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+.bn-container .icon i:hover {
+  color: var(--color-secondary);
+}
+.bn-container .icon .cart {
+  position: relative;
+}
+.bn-container .icon .cart::before {
+  content: "3";
+  position: absolute;
+  top: -0.5rem;
+  right: -0.5rem;
+  font-size: 0.7rem;
+  height: 1rem;
+  width: 1rem;
+  background: var(--color-primary);
+  background: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.menu-btn {
+  display: none;
+}
+/* =======================================
+             HEADER SEARCH BOX
+=========================================*/
+
+.header {
+  background: var(--color-bg1);
+  padding: 0.5rem 0;
+  position: relative;
+}
+.header .container {
+  display: flex;
+  justify-content: flex-end;
+}
+.search-form {
+  width: 30rem;
+  height: 2.2rem;
+  background: var(--color-bg);
+  box-shadow: var(--shadow);
+  border-radius: 0.3rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  z-index: 111;
+}
+.search-form input {
+  height: 100%;
+  width: 100%;
+  background: none;
+  color: var(--color-text);
+  padding: 0 1rem;
+}
+.search-form label {
+  padding-left: 1rem;
+  cursor: pointer;
+}
+.search-form label {
+  padding-left: 1rem;
+  cursor: pointer;
+}
+/* =====================================
+                HOME 
+======================================= */
+
+.home {
+  padding: 0 0 1rem;
+}
+.home-container {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  gap: 0.5rem;
+  padding: relative;
+}
+.home-container .left {
+  position: relative;
+  top: -2.6rem;
+}
+.home-container .heading {
+  background: var(--color-secondary);
+  display: flex;
+  gap: 1rem;
+  border-radius: 0.3rem 0.3rem 0 0;
+  padding: 0.54rem 1rem;
+  text-transform: capitalize;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--color-primary);
+}
+.home-container .dept-list {
+  border: 0.05rem solid #e2e2e2;
+}
+.home-container .dept-list li {
+  padding: 0.3rem 1rem;
+  border-bottom: 0.05rem solid whitesmoke;
+}
+.home-container .dept-list li a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.home-container .right {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.home .right .image {
+  overflow: hidden;
+  position: relative;
+}
+
+.home .right .image::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(63, 78, 100, 0.15);
+  width: 100%;
+  height: 100%;
+  transition: var(--transition);
+}
+.home .right .info {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 1rem;
+  color: var(--color-primary);
+  z-index: 1;
+}
+.home .right .btn {
+  background: none;
+  border-radius: 0.5rem solid var(--color-primary);
+  color: var(--color-secondary);
+  padding: 0.5rem 0;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 0;
+}
+.home .right p {
+  font-size: 0.8rem;
+  padding-top: 0.2rem;
+  color: var(--color-bg);
+}
+.home .right .info {
+  text-transform: capitalize;
+}
+
+/* =====================================
+               ABOUT
+======================================= */
+
+.about {
+  background: var(--color-secondary);
+  padding: 1.5rem 0;
+}
+.about-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.about-container .box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.about-container .box i {
+  font-size: 2.2rem;
+  color: var(--color-secondary);
+  height: 4rem;
+  width: 4rem;
+  background: var(--color-bg1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.2rem;
+}
+.about-container .box .info {
+  color: var(--color-primary);
+}
+.about-container .box h4 {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.about-container .box p {
+  color: var(--color-bg1);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding-top: 0.8rem;
+}
+/* =======================================
+              FEATURE
+  ======================================= */
+
+.feature-container {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding-top: 7rem;
+  padding-left: 6rem;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.feature-container .col {
+  display: grid;
+  gap: 3rem;
+}
+.feature-container .col .item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.feature-container .item .image {
+  position: relative;
+}
+.feature-container .item .image img {
+  width: 7rem;
+  height: auto;
+  border-radius: 0.1rem;
+}
+.feature-container .image span {
+  position: absolute;
+  bottom: 0.5rem;
+  right: -1rem;
+  background: var(--color-secondary);
+  border-radius: 0.1rem;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  height: 1.7rem;
+  width: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.feature-container .col h3 {
+  position: relative;
+  margin-bottom: 2rem;
+}
+.feature-container .col h3:before {
+  content: "";
+  position: absolute;
+  bottom: -0.7rem;
+  left: 0;
+  background: var(--color-secondary);
+  height: 0.2rem;
+  width: 5rem;
+}
+.feature-container .col h5 {
+  text-transform: capitalize;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.feature-container .col .rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: orange;
+}
+.feature-container .col .rating span {
+  color: var(--color-tertiary);
+}
+.feature-container .price span {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.feature-container .price span:last-child {
+  text-decoration: line-through;
+  padding-left: 0.3rem;
+}
+/* =======================================
+              FEATURE
+  ======================================= */
+
+.banner {
+  padding-top: 5rem;
+  color: #fff;
+}
+.banner-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.banner-container .left {
+  position: relative;
+}
+.banner-container .right {
+  position: relative;
+}
+.banner-container .left .content,
+.banner-container .right .content {
+  position: absolute;
+  top: 15%;
+  left: 2rem;
+  z-index: 1;
+}
+.banner .content h5 {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.banner .content h3 {
+  padding: 0.5rem 0;
+}
+.banner .left .content > span {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: yellow;
+  padding-bottom: 1.5rem;
+}
+.banner .left .countdwn {
+  display: flex;
+  gap: 0.7rem;
+  padding: 0.5rem;
+}
+.banner .countdwn div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+}
+.banner .countdwn span {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.banner .countdwn span:last-child {
+  font-size: 1.15rem;
+}
+.banner .right .price,
+.banner .right .span {
+  font-weight: 600;
+  color: rgb(5, 255, 68);
+  font-size: 1.1rem;
+  padding: 0.5rem 0;
+}
+.banner .right .price span {
+  text-decoration: line-through;
+  margin-left: 0.5rem;
+}
+
+/* ========================================
+             shop
+  ======================================== */
+
+.shop-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5rem;
+  width: 100%;
+  height: 100%;
+  padding: 0, 0.5rem;
+}
+.shop-container .item {
+  overflow: hidden;
+  position: relative;
+}
+.shop-container .item .image img {
+  border-radius: 0.2rem;
+}
+.shop-container .item h5 {
+  font-size: 1rem;
+  position: absolute;
+  align-items: center;
+  display: inline-block;
+}
+.shop-container .item .rating {
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  padding-top: 3rem;
+  position: absolute;
+  align-items: center;
+  display: inline-block;
+}
+.shop-container .item .price {
+  padding-top: 5.9rem;
+}
+.shop-container .price span:last-child {
+  margin-left: 0.5rem;
+  text-decoration: line-through;
+}
+.shop-container .item .icons {
+  position: absolute;
+  top: 0;
+  right: 0.3rem;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+/* =====================================
+          RESPONSIVE BREAKPOINTS
+   ===================================== */
+
+/* Small devices / phones */
+@media (max-width: 600px) {
+  :root {
+    --width-lg: 95%;
+  }
+
+  .container {
+    width: var(--width-lg);
+    padding: 0 0.75rem;
+  }
+
+  /* Navbar: stack logo and menu button */
+  .bn-container {
+    gap: 0.5rem;
+  }
+  .navlist {
+    display: none; /* hide full menu on small screens */
+  }
+  .menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.25rem;
+  }
+
+  .header .container {
+    justify-content: center;
+  }
+
+  .search-form {
+    width: 100%;
+    max-width: 420px;
+    height: 2.4rem;
+  }
+
+  /* Home layout becomes a single column */
+  .home-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .home-container .left {
+    position: static;
+    top: 0;
+  }
+  .home-container .right {
+    grid-template-columns: 1fr;
+  }
+
+  /* Feature: single column lists */
+  .feature-container {
+    grid-template-columns: 1fr;
+    padding-top: 2rem;
+    padding-left: 0.5rem;
+    gap: 1.5rem;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  /* Banner stacks */
+  .banner-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Shop: make items 2 columns */
+  .shop-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .shop-container .item h5,
+  .shop-container .item .rating,
+  .shop-container .item .price {
+    position: static;
+    padding: 0.5rem 0 0;
+  }
+
+  /* increase tap target size for icons */
+  .bn-container .icon i {
+    padding: 0.5rem;
+    font-size: 1.4rem;
+  }
+}
+
+/* Medium devices / tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  :root {
+    --width-lg: 92%;
+  }
+
+  .container {
+    width: var(--width-lg);
+  }
+
+  .home-container {
+    grid-template-columns: 30% 70%;
+  }
+
+  .feature-container {
+    grid-template-columns: 1fr 1fr;
+    padding-left: 1rem;
+  }
+
+  .about-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .shop-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* Large devices / desktops (fine tune wide screens) */
+@media (min-width: 1200px) {
+  :root {
+    --width-lg: 80%;
+  }
+
+  .shop-container {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2.5rem;
+  }
+
+  .feature-container {
+    padding-left: 6rem;
+  }
+}
+
+/* Utility: show nav on open (developer can toggle a class on body or nav) */
+.show-nav .navlist {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--color-primary);
+  padding: 1rem;
+  gap: 1rem;
+  box-shadow: var(--shadow);
+}
+

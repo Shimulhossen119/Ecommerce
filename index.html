@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- REMIX ICON -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <script>
+  const menuBtn = document.querySelector('.menu-btn');
+  menuBtn && menuBtn.addEventListener('click', () => {
+    document.body.classList.toggle('show-nav');
+  });
+</script>
+  <body>
+    <nav>
+      <div class="top-nav">
+        <div class="container">
+          <div class="info">
+            <span><i class="bx bxs-envelope"></i>shakeabraham31@gmail.com</span>
+            <span
+              ><i class="bx bxs-location-plus"></i>7320 Moheshpur Jhanidha</span
+            >
+          </div>
+          <div class="tn-btns">
+            <div class="social-icon">
+             <a href="https://www.facebook.com/profile.php?id=61550825740532"> <i class="bx bxl-facebook-square"></i></a>
+              <i class="bx bxl-twitter"></i>
+              <i class="bx bxl-linkedin-square"></i>
+              <a href="https://www.instagram.com/abraham54874/"><i class="bx bxl-instagram"></i></a>
+              <i class="bx bxl-github"></i>
+            </div>
+            <div>
+              <i class="ri-exchange-dollar-fill"></i>
+              <select name="" id="currency-select">
+                <option value="">USD</option>
+                <option value="">EUR</option>
+                <option value="">USD</option>
+                <option value="">PKR</option>
+              </select>
+            </div>
+            <a href=""><i class="bx bxs-user"></i>Login</a>
+          </div>
+        </div>
+      </div>
+      <div class="botten-nav">
+        <div class="container bn-container">
+          <div class="logo">
+            <div>RSK Designets</div>
+            <div>store</div>
+          </div>
+          <ul class="navlist">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#women">Women</a></li>
+            <li><a href="#men">Men</a></li>
+            <li><a href="#pages">Pages</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="icon">
+            <div class="menu-btn">
+              <i class="bx bx-menu"></i>
+            </div>
+            <i class="bx bxs-heart"></i>
+            <div class="cart">
+              <i class="ri-shopping-cart-fill"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="container">
+        <form action="" class="search-form">
+          <label for="search-box" class="ri-search-line"></label>
+
+          <input type="search" id="search-box" placeholder="Search here.." />
+          <button type="submit" class="btn">Search</button>
+        </form>
+      </div>
+    </header>
+    <!-- ===================================
+                   HOME
+  =======================================-->
+
+    <section class="home" id="home">
+      <div class="container home-container">
+        <div class="left">
+          <span class="heading">
+            <i class="ri-search-line"></i>
+            <span>Categries</span>
+            <i class="ri-arrow-down-s-fill"></i>
+          </span>
+          <ul class="dept-list">
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">cosmetics</a></li>
+            <li><a href="#">electionics</a></li>
+            <li><a href="#">household</a></li>
+            <li><a href="#">kid's c0llection</a></li>
+            <li><a href="#">men's fashion</a></li>
+            <li><a href="#">women's fashion</a></li>
+            <li><a href="#">latest designs</a></li>
+            <li><a href="#">trendy designs</a></li>
+            <li><a href="#">best seller</a></li>
+            <li><a href="#">Discount offer</a></li>
+          </ul>
+        </div>
+     
+      <div class="right">
+        <div class="col col-1">
+          <div class="box">
+            <div class="image">
+              <img
+                src="Brunette_Girls_2022_Beauty_Model_4K_Photo_medium.jpg"
+                alt=""
+              />
+              <div class="info">
+                <h4>Women's collection</h4>
+                <p>634 items</p>
+                <button class="btn">Shop Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col col-2">
+          <div class="box">
+            <div class="image">
+              <img
+                src="20221118_174542-1024x1024.jpg"
+                alt=""
+              />
+              <div class="info">
+                <h4>Men's collection</h4>
+                <p>313 items</p>
+                <button class="btn">Shop Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="image">
+              <img src="pexels-olia-danilevich-6349542.jpg" alt="" />
+              <div class="info">
+                <h4>kid's collection</h4>
+                <p>613 items</p>
+                <button class="btn">Shop Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================
+                   ABOUT
+  =======================================-->
+
+    <section class="about" id="about">
+      <div class="container about-container">
+        <div class="box">
+          <i class="bx bxs-plane-take-off"></i>
+          <div class="info">
+            <h4>Free shopping</h4>
+            <p>Order over 100$</p>
+          </div>
+        </div>
+        <div class="box">
+          <i class="ri-tools-line"></i>
+          <div class="info">
+            <h4>24/7 support</h4>
+            <p>Dedicted support</p>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="ri-lock-line"></i>
+          <div class="info">
+            <h4>secure payments</h4>
+            <p>100% security</p>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="ri-store-line"></i>
+          <div class="info">
+            <h4>best deals</h4>
+            <p>weekly offers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- ===================================
+                   FEATURE
+  =======================================-->
+  <section class="feature" id="feature">
+    <div class="container  feature-container">
+      <div class="col">
+        <h3>Hot Deals</h3>
+        <div class="item">
+          <div class="image">
+            <img src="man-woman-fashion-models-looking-away-38190286.webp" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class='bx bx-star'></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="men-s-leather-jacket.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class='bx bx-star'></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="model-cute-adult-portrait-urban_1139-817.avif" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="desktop-wallpaper-model-on-dog-beautiful-girls-android.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class='bx bx-star'></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="9ef0d50f9c699472bbb7576c3f0b51b8.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col">
+        <h3>Feature Products</h3>
+        <div class="item">
+          <div class="image">
+            <img src="man-woman-fashion-models-looking-away-38190286.webp" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="men-s-leather-jacket.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class='bx bx-star'></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="model-cute-adult-portrait-urban_1139-817.avif" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="desktop-wallpaper-model-on-dog-beautiful-girls-android.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="9ef0d50f9c699472bbb7576c3f0b51b8.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <h3>Best seller</h3>
+        <div class="item">
+          <div class="image">
+            <img src="man-woman-fashion-models-looking-away-38190286.webp" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="men-s-leather-jacket.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="model-cute-adult-portrait-urban_1139-817.avif" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="desktop-wallpaper-model-on-dog-beautiful-girls-android.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="image">
+            <img src="9ef0d50f9c699472bbb7576c3f0b51b8.jpg" alt="">
+            <span>30%</span>
+          </div>
+          <div class="info">
+            <h5>Men casual black T-shirt</h5>
+            <div class="rating">
+              <div>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <span>(1122)</span>
+            </div>
+            <div class="price">
+              <span>99.00$</span>
+              <span>77.00$</span>
+            </div>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+<!-- ===================================
+                   BANNER
+  =======================================-->
+<section class="banner" id="banner">
+  <div class="container banner-container">
+    <div class="left">
+      <div class="layer"></div>
+      <div class="image">
+        <img src="men-s-leather-jacket.jpg" alt="">
+      </div>
+      <div class="content">
+        <h5>Discount Offer</h5>
+        <h3>Summar 2023</h3>
+        <span>60% OFF</span>
+        <div class="countdwn">
+          <div>
+            <span>Days</span>
+            <span>01</span>
+          </div>
+          <div>
+            <span>Hour</span>
+            <span>23</span>
+          </div>
+          <div>
+            <span>Min</span>
+            <span>55</span>
+          </div>
+          <div>
+            <span>Sec</span>
+            <span>60</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="layer"></div>
+      <div class="image">
+        <img src="winter-closed-eyes-beanie-brunette-wallpaper-preview.jpg" alt="">
+      </div>
+      <div class="content">
+        <h5>Trend 2023</h5>
+        <h3>Me Canvas Sneakers</h3>
+        <div class="price">$99<span>$200</span></div>
+        <a href="https://www.daraz.com.bd/products/2024-i324310736-s1552369638.html?spm=a2a0e.searchlist.sku.17.223c2507luAgSe&search=1">
+        <button class="btn">Shop Now</button></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+             SHOP
+===========================================-->
+
+<section class="shop" id="shop">
+  <div class="title">
+    <h2>Our Products</h2>
+  </div>
+  <div class="container  shop-container">
+    <div class="title">
+      <div class="item">
+        <div class="image">
+          <img src="f0da7492e00785938dfc0c5b9fc3ae4e.jpg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Grawa black conacntion sytores</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class='bx bx-star'></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>111.00$</span>
+            <span>189.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="55a79916e61f1c829d2855b0d35662d3.jpg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>business-professional-guys-winter-outfits</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class='bx bx-star'></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>123.00$</span>
+            <span>231.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+
+      <div class="item">
+        <div class="image">
+          <img src="image 19.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Grawa whide comanation jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class='bx bx-star'></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>123.00$</span>
+            <span>231.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 18.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Asd hude</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>59.00$</span>
+            <span>77.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 17.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>black Jackets jsee for women</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class='bx bx-star'></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>34.00$</span>
+            <span>77.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 16.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Men casual black jhoes</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>204.00$</span>
+            <span>299.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="col">
+      <div class="item">
+        <div class="image">
+          <img src="image 15.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>casual black </h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>258.00$</span>
+            <span>457.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 14.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>casual black Jackets </h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class='bx bx-star'></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>167.00$</span>
+            <span>209.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 12.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Men casual gray Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>200.00$</span>
+            <span>320.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 11.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Fur Collar Overknee Long Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>99.00$</span>
+            <span>77.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="images 10.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5> Hooded Down Feel Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>45.00$</span>
+            <span>108.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="item">
+        <div class="image">
+          <img src="image 12.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5> Fur Collar Overknee Long Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>145.00$</span>
+            <span>191.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 13.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5> Mens Hooded Orange Puffer Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>107.00$</span>
+            <span>287.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="22e4293d20e228d070ec486f924c500a.jpg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5> Men Trench Coat Mens Casual Winter Jacket</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>100.00$</span>
+            <span>240.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="images (8).jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Full Sleeve Funky Jackets For Men</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>99.00$</span>
+            <span>77.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="image">
+          <img src="image 14.jpeg" alt="">
+          <span>30%</span>
+        </div>
+        <div class="info">
+          <h5>Black cold frdc Jackets</h5>
+          <div class="rating">
+            <div>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <span>(1122)</span>
+          </div>
+          <div class="price">
+            <span>99.00$</span>
+            <span>77.00$</span>
+          </div>
+          <div class="icons">
+            <i class="ri-heart-fill"></i>
+            <i class="ri-eye-fill"></i>
+            <i class="ri-shopping-cart-fill"></i>
+
+          </div>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-248412.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>melk  1 leter</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-279480.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>king perfume 100 mg</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-2587370.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Venus HD Profesional Make-up</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-3616993.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>CVD Lotian 1000 mg</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-4041391.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Roje consfor 10 mle</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+    </div>
+  </div>
+  </div>
+  <div class="col">
+    <div class="item">
+      <div class="image">
+        <img src="pexels-kristin-vogt-54203 (1).jpg" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Lite Back hude fonr women</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-4202326.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Eisenberg Combo</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-10761633.jpeg" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Men jacl</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-10761635.jpeg" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>foefnje ijro</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="image">
+        <img src="pexels-photo-18793471.webp" alt="">
+        <span>30%</span>
+      </div>
+      <div class="info">
+        <h5>Growon ofnser fon women</h5>
+        <div class="rating">
+          <div>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <span>(1122)</span>
+        </div>
+        <div class="price">
+          <span>99.00$</span>
+          <span>77.00$</span>
+        </div>
+        <div class="icons">
+          <i class="ri-heart-fill"></i>
+          <i class="ri-eye-fill"></i>
+          <i class="ri-shopping-cart-fill"></i>
+
+        </div>
+    </div>
+  </div>
+  </div>
+
+
+  
+</section>
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
